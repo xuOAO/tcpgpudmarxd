@@ -1,0 +1,2 @@
+/usr/bin/ar qc libunix_socket_server_lib.a CMakeFiles/unix_socket_server_lib.dir/unix_socket_connection.cc.o CMakeFiles/unix_socket_server_lib.dir/unix_socket_server.cc.o
+/usr/bin/ranlib libunix_socket_server_lib.a

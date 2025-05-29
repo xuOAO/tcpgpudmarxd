@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtcpgpudmarxd_proto.a CMakeFiles/tcpgpudmarxd_proto.dir/unix_socket_proto.pb.cc.o CMakeFiles/tcpgpudmarxd_proto.dir/unix_socket_message.pb.cc.o CMakeFiles/tcpgpudmarxd_proto.dir/gpu_rxq_configuration.pb.cc.o
+/usr/bin/ranlib libtcpgpudmarxd_proto.a

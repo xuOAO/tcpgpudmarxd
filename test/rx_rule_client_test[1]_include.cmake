@@ -1,0 +1,5 @@
+if(EXISTS "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/rx_rule_client_test[1]_tests.cmake")
+  include("/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/rx_rule_client_test[1]_tests.cmake")
+else()
+  add_test(rx_rule_client_test_NOT_BUILT rx_rule_client_test_NOT_BUILT)
+endif()

@@ -1,0 +1,5 @@
+if(EXISTS "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/proto_utils_test[1]_tests.cmake")
+  include("/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/proto_utils_test[1]_tests.cmake")
+else()
+  add_test(proto_utils_test_NOT_BUILT proto_utils_test_NOT_BUILT)
+endif()

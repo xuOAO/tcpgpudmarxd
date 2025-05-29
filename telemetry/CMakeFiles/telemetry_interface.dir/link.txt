@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtelemetry_interface.a CMakeFiles/telemetry_interface.dir/telemetry_interface.cc.o
+/usr/bin/ranlib libtelemetry_interface.a

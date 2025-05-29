@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcuda_ipc_memhandle_exporter.a CMakeFiles/cuda_ipc_memhandle_exporter.dir/cuda_ipc_memhandle_exporter.cu.o
+/usr/bin/ranlib libcuda_ipc_memhandle_exporter.a

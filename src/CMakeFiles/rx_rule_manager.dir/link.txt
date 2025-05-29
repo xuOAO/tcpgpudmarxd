@@ -1,0 +1,2 @@
+/usr/bin/ar qc librx_rule_manager.a CMakeFiles/rx_rule_manager.dir/rx_rule_manager.cc.o
+/usr/bin/ranlib librx_rule_manager.a

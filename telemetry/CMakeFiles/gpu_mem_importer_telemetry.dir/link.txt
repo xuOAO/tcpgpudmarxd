@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgpu_mem_importer_telemetry.a CMakeFiles/gpu_mem_importer_telemetry.dir/gpu_mem_importer_telemetry.cc.o
+/usr/bin/ranlib libgpu_mem_importer_telemetry.a

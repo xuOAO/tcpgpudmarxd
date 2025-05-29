@@ -1,0 +1,5 @@
+if(EXISTS "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/gpu_rxq_configuration_factory_test[1]_tests.cmake")
+  include("/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/gpu_rxq_configuration_factory_test[1]_tests.cmake")
+else()
+  add_test(gpu_rxq_configuration_factory_test_NOT_BUILT gpu_rxq_configuration_factory_test_NOT_BUILT)
+endif()

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcuda_common.a CMakeFiles/cuda_common.dir/common.cu.o CMakeFiles/cuda_common.dir/cuda_context_manager.cu.o
+/usr/bin/ranlib libcuda_common.a

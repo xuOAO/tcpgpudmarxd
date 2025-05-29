@@ -1,0 +1,2 @@
+/usr/bin/ar qc libproto_utils.a CMakeFiles/proto_utils.dir/proto_utils.cc.o
+/usr/bin/ranlib libproto_utils.a

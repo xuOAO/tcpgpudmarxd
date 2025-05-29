@@ -1,0 +1,5 @@
+if(EXISTS "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/unix_socket_test[1]_tests.cmake")
+  include("/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/unix_socket_test[1]_tests.cmake")
+else()
+  add_test(unix_socket_test_NOT_BUILT unix_socket_test_NOT_BUILT)
+endif()

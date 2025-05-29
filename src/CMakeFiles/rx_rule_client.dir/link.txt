@@ -1,0 +1,2 @@
+/usr/bin/ar qc librx_rule_client.a CMakeFiles/rx_rule_client.dir/rx_rule_client.cc.o
+/usr/bin/ranlib librx_rule_client.a

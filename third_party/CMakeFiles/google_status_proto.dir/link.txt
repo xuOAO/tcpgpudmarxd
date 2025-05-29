@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgoogle_status_proto.a CMakeFiles/google_status_proto.dir/code.pb.cc.o CMakeFiles/google_status_proto.dir/status.pb.cc.o
+/usr/bin/ranlib libgoogle_status_proto.a

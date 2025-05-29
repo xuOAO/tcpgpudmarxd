@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnic_configurator.a CMakeFiles/nic_configurator.dir/dummy_ethtool_nic_configurator.cc.o CMakeFiles/nic_configurator.dir/ethtool_no_headersplit_nic_configurator.cc.o CMakeFiles/nic_configurator.dir/ethtool_nic_configurator.cc.o CMakeFiles/nic_configurator.dir/nic_configurator_factory.cc.o CMakeFiles/nic_configurator.dir/vf_reset_detector.cc.o
+/usr/bin/ranlib libnic_configurator.a

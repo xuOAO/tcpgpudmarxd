@@ -1,0 +1,2 @@
+/usr/bin/ar qc libapplication_registry_manager.a CMakeFiles/application_registry_manager.dir/application_registry_manager.cc.o
+/usr/bin/ranlib libapplication_registry_manager.a

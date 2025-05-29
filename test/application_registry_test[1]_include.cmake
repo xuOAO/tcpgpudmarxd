@@ -1,0 +1,5 @@
+if(EXISTS "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/application_registry_test[1]_tests.cmake")
+  include("/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/application_registry_test[1]_tests.cmake")
+else()
+  add_test(application_registry_test_NOT_BUILT application_registry_test_NOT_BUILT)
+endif()

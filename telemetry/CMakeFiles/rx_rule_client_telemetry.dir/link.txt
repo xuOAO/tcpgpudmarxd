@@ -1,0 +1,2 @@
+/usr/bin/ar qc librx_rule_client_telemetry.a CMakeFiles/rx_rule_client_telemetry.dir/rx_rule_client_telemetry.cc.o
+/usr/bin/ranlib librx_rule_client_telemetry.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcu_ipc_memfd_handle_importer.a CMakeFiles/cu_ipc_memfd_handle_importer.dir/cu_ipc_memfd_handle_importer.cu.o
+/usr/bin/ranlib libcu_ipc_memfd_handle_importer.a

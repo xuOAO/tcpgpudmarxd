@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcu_dmabuf_gpu_page_allocator.a CMakeFiles/cu_dmabuf_gpu_page_allocator.dir/cu_dmabuf_gpu_page_allocator.cu.o
+/usr/bin/ranlib libcu_dmabuf_gpu_page_allocator.a

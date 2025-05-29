@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcuda_ipc_memhandle.a CMakeFiles/cuda_ipc_memhandle.dir/cuda_ipc_memhandle.cu.o
+/usr/bin/ranlib libcuda_ipc_memhandle.a

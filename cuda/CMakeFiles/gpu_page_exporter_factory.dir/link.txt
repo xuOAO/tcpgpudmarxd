@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgpu_page_exporter_factory.a CMakeFiles/gpu_page_exporter_factory.dir/gpu_page_exporter_factory.cu.o
+/usr/bin/ranlib libgpu_page_exporter_factory.a

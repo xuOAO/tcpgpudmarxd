@@ -1,0 +1,11 @@
+gpu_rxq_configs {
+    gpu_infos {
+        gpu_pci_addr: "0000:07:00.0"
+        queue_ids: 1
+    }
+    nic_pci_addr: "0000:09:00.0"
+    ifname: "eth0"
+}
+max_rx_rules: 5
+tcpd_queue_size: 1024
+rss_set_size: 1

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtcpgpudmarxd_telemetry_proto.a CMakeFiles/tcpgpudmarxd_telemetry_proto.dir/rx_manager_telemetry.pb.cc.o CMakeFiles/tcpgpudmarxd_telemetry_proto.dir/rx_manager_telemetry.grpc.pb.cc.o
+/usr/bin/ranlib libtcpgpudmarxd_telemetry_proto.a

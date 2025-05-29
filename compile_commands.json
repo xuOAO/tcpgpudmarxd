@@ -1,0 +1,344 @@
+[
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/google_status_proto.dir/code.pb.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party/code.pb.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party/code.pb.cc",
+  "output": "third_party/CMakeFiles/google_status_proto.dir/code.pb.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/google_status_proto.dir/status.pb.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party/status.pb.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party/status.pb.cc",
+  "output": "third_party/CMakeFiles/google_status_proto.dir/status.pb.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/proto",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/tcpgpudmarxd_proto.dir/unix_socket_proto.pb.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/proto/unix_socket_proto.pb.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/proto/unix_socket_proto.pb.cc",
+  "output": "proto/CMakeFiles/tcpgpudmarxd_proto.dir/unix_socket_proto.pb.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/proto",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/tcpgpudmarxd_proto.dir/unix_socket_message.pb.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/proto/unix_socket_message.pb.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/proto/unix_socket_message.pb.cc",
+  "output": "proto/CMakeFiles/tcpgpudmarxd_proto.dir/unix_socket_message.pb.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/proto",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/tcpgpudmarxd_proto.dir/gpu_rxq_configuration.pb.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/proto/gpu_rxq_configuration.pb.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/proto/gpu_rxq_configuration.pb.cc",
+  "output": "proto/CMakeFiles/tcpgpudmarxd_proto.dir/gpu_rxq_configuration.pb.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/gpu_rxq_configurator.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/a3_gpu_rxq_configurator.cu -o CMakeFiles/gpu_rxq_configurator.dir/a3_gpu_rxq_configurator.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/a3_gpu_rxq_configurator.cu",
+  "output": "src/CMakeFiles/gpu_rxq_configurator.dir/a3_gpu_rxq_configurator.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /usr/local/cuda-12.9/targets/x86_64-linux/include -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_rxq_configurator.dir/a3vm_gpu_rxq_configurator.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/a3vm_gpu_rxq_configurator.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/a3vm_gpu_rxq_configurator.cc",
+  "output": "src/CMakeFiles/gpu_rxq_configurator.dir/a3vm_gpu_rxq_configurator.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /usr/local/cuda-12.9/targets/x86_64-linux/include -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_rxq_configurator.dir/gpu_rxq_configuration_factory.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/gpu_rxq_configuration_factory.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/gpu_rxq_configuration_factory.cc",
+  "output": "src/CMakeFiles/gpu_rxq_configurator.dir/gpu_rxq_configuration_factory.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /usr/local/cuda-12.9/targets/x86_64-linux/include -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_rxq_configurator.dir/monstertruck_gpu_rxq_configurator.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/monstertruck_gpu_rxq_configurator.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/monstertruck_gpu_rxq_configurator.cc",
+  "output": "src/CMakeFiles/gpu_rxq_configurator.dir/monstertruck_gpu_rxq_configurator.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /usr/local/cuda-12.9/targets/x86_64-linux/include -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_rxq_configurator.dir/predvt_gpu_rxq_configurator.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/predvt_gpu_rxq_configurator.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/predvt_gpu_rxq_configurator.cc",
+  "output": "src/CMakeFiles/gpu_rxq_configurator.dir/predvt_gpu_rxq_configurator.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /usr/local/cuda-12.9/targets/x86_64-linux/include -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_rxq_configurator.dir/pci_helpers.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/pci_helpers.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/pci_helpers.cc",
+  "output": "src/CMakeFiles/gpu_rxq_configurator.dir/pci_helpers.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/nic_configurator.dir/dummy_ethtool_nic_configurator.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/dummy_ethtool_nic_configurator.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/dummy_ethtool_nic_configurator.cc",
+  "output": "src/CMakeFiles/nic_configurator.dir/dummy_ethtool_nic_configurator.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/nic_configurator.dir/ethtool_no_headersplit_nic_configurator.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/ethtool_no_headersplit_nic_configurator.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/ethtool_no_headersplit_nic_configurator.cc",
+  "output": "src/CMakeFiles/nic_configurator.dir/ethtool_no_headersplit_nic_configurator.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/nic_configurator.dir/ethtool_nic_configurator.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/ethtool_nic_configurator.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/ethtool_nic_configurator.cc",
+  "output": "src/CMakeFiles/nic_configurator.dir/ethtool_nic_configurator.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/nic_configurator.dir/nic_configurator_factory.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/nic_configurator_factory.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/nic_configurator_factory.cc",
+  "output": "src/CMakeFiles/nic_configurator.dir/nic_configurator_factory.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/nic_configurator.dir/vf_reset_detector.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/vf_reset_detector.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/vf_reset_detector.cc",
+  "output": "src/CMakeFiles/nic_configurator.dir/vf_reset_detector.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_page_exporter_interface.dir/gpu_page_exporter_interface.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/gpu_page_exporter_interface.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/gpu_page_exporter_interface.cc",
+  "output": "src/CMakeFiles/gpu_page_exporter_interface.dir/gpu_page_exporter_interface.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/unix_socket_server_lib.dir/unix_socket_connection.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_connection.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_connection.cc",
+  "output": "src/CMakeFiles/unix_socket_server_lib.dir/unix_socket_connection.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/unix_socket_server_lib.dir/unix_socket_server.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_server.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_server.cc",
+  "output": "src/CMakeFiles/unix_socket_server_lib.dir/unix_socket_server.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/unix_socket_client_lib.dir/unix_socket_client.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_client.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_client.cc",
+  "output": "src/CMakeFiles/unix_socket_client_lib.dir/unix_socket_client.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/unix_socket_client_lib.dir/unix_socket_connection.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_connection.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/unix_socket_connection.cc",
+  "output": "src/CMakeFiles/unix_socket_client_lib.dir/unix_socket_connection.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/socket_helper.dir/socket_helper.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/socket_helper.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/socket_helper.cc",
+  "output": "src/CMakeFiles/socket_helper.dir/socket_helper.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/proto_utils.dir/proto_utils.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/proto_utils.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/proto_utils.cc",
+  "output": "src/CMakeFiles/proto_utils.dir/proto_utils.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/rx_rule_client.dir/rx_rule_client.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/rx_rule_client.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/rx_rule_client.cc",
+  "output": "src/CMakeFiles/rx_rule_client.dir/rx_rule_client.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/rx_rule_manager.dir/rx_rule_manager.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/rx_rule_manager.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/rx_rule_manager.cc",
+  "output": "src/CMakeFiles/rx_rule_manager.dir/rx_rule_manager.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/application_registry_manager.dir/application_registry_manager.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/application_registry_manager.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/application_registry_manager.cc",
+  "output": "src/CMakeFiles/application_registry_manager.dir/application_registry_manager.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/application_registry_client.dir/application_registry_client.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/src/application_registry_client.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/src/application_registry_client.cc",
+  "output": "src/CMakeFiles/application_registry_client.dir/application_registry_client.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/cuda_common.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/common.cu -o CMakeFiles/cuda_common.dir/common.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/common.cu",
+  "output": "cuda/CMakeFiles/cuda_common.dir/common.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/cuda_common.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_context_manager.cu -o CMakeFiles/cuda_common.dir/cuda_context_manager.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_context_manager.cu",
+  "output": "cuda/CMakeFiles/cuda_common.dir/cuda_context_manager.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/cuda_ipc_memhandle.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_ipc_memhandle.cu -o CMakeFiles/cuda_ipc_memhandle.dir/cuda_ipc_memhandle.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_ipc_memhandle.cu",
+  "output": "cuda/CMakeFiles/cuda_ipc_memhandle.dir/cuda_ipc_memhandle.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/dmabuf_gpu_page_allocator.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/dmabuf_gpu_page_allocator.cu -o CMakeFiles/dmabuf_gpu_page_allocator.dir/dmabuf_gpu_page_allocator.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/dmabuf_gpu_page_allocator.cu",
+  "output": "cuda/CMakeFiles/dmabuf_gpu_page_allocator.dir/dmabuf_gpu_page_allocator.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/cuda_ipc_memhandle_exporter.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_ipc_memhandle_exporter.cu -o CMakeFiles/cuda_ipc_memhandle_exporter.dir/cuda_ipc_memhandle_exporter.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_ipc_memhandle_exporter.cu",
+  "output": "cuda/CMakeFiles/cuda_ipc_memhandle_exporter.dir/cuda_ipc_memhandle_exporter.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler -DCARES_STATICLIB --options-file CMakeFiles/cuda_ipc_memhandle_importer.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_ipc_memhandle_importer.cu -o CMakeFiles/cuda_ipc_memhandle_importer.dir/cuda_ipc_memhandle_importer.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cuda_ipc_memhandle_importer.cu",
+  "output": "cuda/CMakeFiles/cuda_ipc_memhandle_importer.dir/cuda_ipc_memhandle_importer.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/cu_ipc_memfd_handle.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_ipc_memfd_handle.cu -o CMakeFiles/cu_ipc_memfd_handle.dir/cu_ipc_memfd_handle.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_ipc_memfd_handle.cu",
+  "output": "cuda/CMakeFiles/cu_ipc_memfd_handle.dir/cu_ipc_memfd_handle.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/cu_dmabuf_gpu_page_allocator.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_dmabuf_gpu_page_allocator.cu -o CMakeFiles/cu_dmabuf_gpu_page_allocator.dir/cu_dmabuf_gpu_page_allocator.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_dmabuf_gpu_page_allocator.cu",
+  "output": "cuda/CMakeFiles/cu_dmabuf_gpu_page_allocator.dir/cu_dmabuf_gpu_page_allocator.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/cu_ipc_memfd_handle_exporter.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_ipc_memfd_exporter.cu -o CMakeFiles/cu_ipc_memfd_handle_exporter.dir/cu_ipc_memfd_exporter.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_ipc_memfd_exporter.cu",
+  "output": "cuda/CMakeFiles/cu_ipc_memfd_handle_exporter.dir/cu_ipc_memfd_exporter.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler -DCARES_STATICLIB --options-file CMakeFiles/cu_ipc_memfd_handle_importer.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_ipc_memfd_handle_importer.cu -o CMakeFiles/cu_ipc_memfd_handle_importer.dir/cu_ipc_memfd_handle_importer.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/cu_ipc_memfd_handle_importer.cu",
+  "output": "cuda/CMakeFiles/cu_ipc_memfd_handle_importer.dir/cu_ipc_memfd_handle_importer.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/gpu_page_exporter_factory.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/gpu_page_exporter_factory.cu -o CMakeFiles/gpu_page_exporter_factory.dir/gpu_page_exporter_factory.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/cuda/gpu_page_exporter_factory.cu",
+  "output": "cuda/CMakeFiles/gpu_page_exporter_factory.dir/gpu_page_exporter_factory.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/app",
+  "command": "/usr/local/cuda-12.9/bin/nvcc -forward-unknown-to-host-compiler -DCARES_STATICLIB --options-file CMakeFiles/tcpgpudmarxd.dir/includes_CUDA.rsp -O3 -DNDEBUG -std=c++17 \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIE -x cu -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/app/tcpgpudmarxd.cu -o CMakeFiles/tcpgpudmarxd.dir/tcpgpudmarxd.cu.o",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/app/tcpgpudmarxd.cu",
+  "output": "app/CMakeFiles/tcpgpudmarxd.dir/tcpgpudmarxd.cu.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++17 -fPIE -o CMakeFiles/unix_socket_test.dir/unix_socket_server_client_test.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/test/unix_socket_server_client_test.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/unix_socket_server_client_test.cc",
+  "output": "test/CMakeFiles/unix_socket_test.dir/unix_socket_server_client_test.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -O3 -DNDEBUG -std=gnu++17 -fPIE -o CMakeFiles/rx_rule_manager_test.dir/rx_rule_manager_test.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/test/rx_rule_manager_test.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/rx_rule_manager_test.cc",
+  "output": "test/CMakeFiles/rx_rule_manager_test.dir/rx_rule_manager_test.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -O3 -DNDEBUG -std=gnu++17 -fPIE -o CMakeFiles/rx_rule_client_test.dir/rx_rule_client_test.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/test/rx_rule_client_test.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/rx_rule_client_test.cc",
+  "output": "test/CMakeFiles/rx_rule_client_test.dir/rx_rule_client_test.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -O3 -DNDEBUG -std=gnu++17 -fPIE -o CMakeFiles/application_registry_test.dir/application_registry_test.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/test/application_registry_test.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/application_registry_test.cc",
+  "output": "test/CMakeFiles/application_registry_test.dir/application_registry_test.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -O3 -DNDEBUG -std=gnu++17 -fPIE -o CMakeFiles/gpu_rxq_configuration_factory_test.dir/gpu_rxq_configuration_factory_test.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/test/gpu_rxq_configuration_factory_test.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/gpu_rxq_configuration_factory_test.cc",
+  "output": "test/CMakeFiles/gpu_rxq_configuration_factory_test.dir/gpu_rxq_configuration_factory_test.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -O3 -DNDEBUG -std=gnu++17 -fPIE -o CMakeFiles/proto_utils_test.dir/proto_utils_test.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/test/proto_utils_test.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/proto_utils_test.cc",
+  "output": "test/CMakeFiles/proto_utils_test.dir/proto_utils_test.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -O3 -DNDEBUG -std=gnu++17 -fPIE -o CMakeFiles/socket_helper_test.dir/socket_helper_test.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/test/socket_helper_test.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/test/socket_helper_test.cc",
+  "output": "test/CMakeFiles/socket_helper_test.dir/socket_helper_test.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++17 -fPIC -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++17 -fPIC -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++17 -fPIC -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/include -isystem /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++17 -fPIC -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/telemetry_interface.dir/telemetry_interface.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/telemetry_interface.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/telemetry_interface.cc",
+  "output": "telemetry/CMakeFiles/telemetry_interface.dir/telemetry_interface.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/rx_rule_client_telemetry.dir/rx_rule_client_telemetry.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/rx_rule_client_telemetry.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/rx_rule_client_telemetry.cc",
+  "output": "telemetry/CMakeFiles/rx_rule_client_telemetry.dir/rx_rule_client_telemetry.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_mem_importer_telemetry.dir/gpu_mem_importer_telemetry.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/gpu_mem_importer_telemetry.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/gpu_mem_importer_telemetry.cc",
+  "output": "telemetry/CMakeFiles/gpu_mem_importer_telemetry.dir/gpu_mem_importer_telemetry.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/rx_rule_manager_telemetry.dir/rx_rule_manager_telemetry.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/rx_rule_manager_telemetry.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/rx_rule_manager_telemetry.cc",
+  "output": "telemetry/CMakeFiles/rx_rule_manager_telemetry.dir/rx_rule_manager_telemetry.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/home/tcpx/nccl-tcpx/tcpgpudmarxd -I/home/tcpx/nccl-tcpx/tcpgpudmarxd/third_party -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/gpu_mem_exporter_telemetry.dir/gpu_mem_exporter_telemetry.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/gpu_mem_exporter_telemetry.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/gpu_mem_exporter_telemetry.cc",
+  "output": "telemetry/CMakeFiles/gpu_mem_exporter_telemetry.dir/gpu_mem_exporter_telemetry.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/proto",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB  -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/tcpgpudmarxd_telemetry_proto.dir/rx_manager_telemetry.pb.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/proto/rx_manager_telemetry.pb.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/proto/rx_manager_telemetry.pb.cc",
+  "output": "telemetry/proto/CMakeFiles/tcpgpudmarxd_telemetry_proto.dir/rx_manager_telemetry.pb.cc.o"
+},
+{
+  "directory": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/proto",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB  -O3 -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/tcpgpudmarxd_telemetry_proto.dir/rx_manager_telemetry.grpc.pb.cc.o -c /home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/proto/rx_manager_telemetry.grpc.pb.cc",
+  "file": "/home/tcpx/nccl-tcpx/tcpgpudmarxd/telemetry/proto/rx_manager_telemetry.grpc.pb.cc",
+  "output": "telemetry/proto/CMakeFiles/tcpgpudmarxd_telemetry_proto.dir/rx_manager_telemetry.grpc.pb.cc.o"
+}
+]

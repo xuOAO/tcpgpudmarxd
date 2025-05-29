@@ -1,0 +1,2 @@
+/usr/bin/ar qc libapplication_registry_client.a CMakeFiles/application_registry_client.dir/application_registry_client.cc.o
+/usr/bin/ranlib libapplication_registry_client.a

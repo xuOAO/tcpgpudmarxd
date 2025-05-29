@@ -1,0 +1,2 @@
+/usr/bin/ar qc librx_rule_manager_telemetry.a CMakeFiles/rx_rule_manager_telemetry.dir/rx_rule_manager_telemetry.cc.o
+/usr/bin/ranlib librx_rule_manager_telemetry.a
